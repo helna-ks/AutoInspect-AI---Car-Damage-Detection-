@@ -1,0 +1,208 @@
+# CAR DASHBOARD WARNING LIGHTS - VEHICLE SAFETY GUIDE
+
+## 1. What Are Dashboard Warning Lights?
+
+Dashboard warning lights are indicators displayed on a vehicle's instrument panel to inform the driver about the condition of different vehicle systems.
+
+They help drivers identify potential problems related to the engine, brakes, battery, tyres, oil pressure and other components.
+
+Some warning lights indicate minor issues, while others indicate serious problems that require immediate attention.
+
+## 2. Types of Dashboard Warning Lights
+
+Dashboard warning lights are commonly classified into three categories.
+
+### Red Warning Lights
+
+Red warning lights generally indicate serious problems or conditions requiring immediate attention.
+
+Drivers should safely stop the vehicle when required and follow the manufacturer's instructions.
+
+### Yellow or Amber Warning Lights
+
+Yellow or amber warning lights indicate a warning or potential problem that needs attention.
+
+The vehicle may sometimes remain operational, but the issue should be investigated promptly.
+
+### Green or Blue Indicator Lights
+
+Green and blue lights generally indicate that a vehicle feature or system is active.
+
+Examples include headlights, high beams and turn indicators.
+
+The meaning of each warning light depends on the vehicle manufacturer and model.
+
+## 3. Common Dashboard Warning Lights
+
+### Engine Check Light
+
+The check engine light indicates that the engine management or emissions control system has detected a problem.
+
+Possible causes include:
+- Faulty oxygen sensor.
+- Loose or damaged fuel cap.
+- Ignition system problems.
+- Fuel system problems.
+- Emissions system faults.
+
+Recommended action:
+
+Have the vehicle diagnosed using appropriate diagnostic equipment. If the light flashes or the engine runs roughly, reduce load and seek immediate professional assistance.
+
+### Engine Oil Pressure Warning Light
+
+This warning indicates that engine oil pressure may be too low.
+
+Possible causes include:
+- Insufficient engine oil.
+- Oil leakage.
+- Oil pump problems.
+- Blocked oil passages.
+- Other lubrication system faults.
+
+Recommended action:
+
+Safely stop the vehicle and switch off the engine as soon as possible. Do not continue driving with a low oil-pressure warning. Seek professional assistance.
+
+### Battery Warning Light
+
+The battery warning light generally indicates a problem with the vehicle's charging system.
+
+Possible causes include:
+- Alternator problems.
+- Damaged drive belt.
+- Loose battery connections.
+- Charging system faults.
+- Wiring problems.
+
+Recommended action:
+
+Have the charging system inspected promptly. If the warning remains on, the vehicle may lose electrical power and eventually stop operating.
+
+### Engine Temperature Warning Light
+
+This warning indicates that the engine may be overheating.
+
+Possible causes include:
+- Low coolant level.
+- Coolant leakage.
+- Faulty radiator.
+- Cooling fan problems.
+- Thermostat malfunction.
+
+Recommended action:
+
+Safely stop the vehicle and switch off the engine. Allow it to cool. Never open a hot radiator or coolant reservoir cap. Seek professional assistance if overheating continues.
+
+### ABS Warning Light
+
+The Anti-lock Braking System (ABS) warning light indicates a possible fault in the ABS.
+
+Possible causes include:
+- Faulty wheel speed sensor.
+- Damaged ABS wiring.
+- ABS control module problems.
+- Other braking system faults.
+
+Recommended action:
+
+Have the ABS system inspected by a qualified technician. Normal braking may remain available, but the anti-lock function may not work correctly.
+
+### Brake Warning Light
+
+The brake warning light may indicate:
+- Parking brake is engaged.
+- Low brake fluid.
+- Brake system malfunction.
+- Other braking system problems.
+
+Recommended action:
+
+Check whether the parking brake is fully released. If the warning remains illuminated, safely stop and arrange professional inspection. Do not continue driving if braking performance is affected.
+
+### Tyre Pressure Monitoring System (TPMS) Warning Light
+
+This warning indicates that one or more tyres may have low air pressure or that the tyre pressure monitoring system has detected a fault.
+
+Possible causes include:
+- Low tyre pressure.
+- Punctured tyre.
+- Air leakage.
+- Faulty pressure sensor.
+
+Recommended action:
+
+Check tyre pressure using a suitable gauge and adjust it according to the manufacturer's recommendations. Inspect damaged tyres before continuing your journey.
+
+### Airbag Warning Light
+
+The airbag warning light indicates a possible fault in the vehicle's airbag or supplementary restraint system.
+
+Possible causes include:
+- Faulty airbag sensors.
+- Wiring problems.
+- Airbag control module faults.
+- Seat belt pretensioner problems.
+
+Recommended action:
+
+Have the airbag system inspected promptly. The airbags may not function correctly during an accident.
+
+### Fuel Warning Light
+
+The fuel warning light indicates that the fuel level is low.
+
+Recommended action:
+
+Refuel the vehicle as soon as possible to avoid running out of fuel.
+
+### Seat Belt Warning Light
+
+This warning indicates that a seat belt may not be fastened correctly or that a seat belt sensor has detected an issue.
+
+Recommended action:
+
+Fasten the seat belts properly and ensure all passengers are wearing them.
+
+## 4. What Should You Do When a Warning Light Appears?
+
+Follow these general steps:
+
+1. Identify the warning light on the dashboard.
+2. Check its colour and symbol.
+3. Refer to the vehicle owner's manual.
+4. Observe whether the vehicle shows unusual behaviour.
+5. Safely stop if the warning indicates a serious problem.
+6. Contact roadside assistance or a qualified mechanic when necessary.
+7. Do not ignore persistent warning lights.
+
+## 5. Why Should Dashboard Warning Lights Never Be Ignored?
+
+Ignoring warning lights may result in:
+
+- Increased engine damage.
+- Brake system failure.
+- Vehicle overheating.
+- Electrical system problems.
+- Reduced driving safety.
+- Expensive repair costs.
+
+Early inspection can help identify problems before they become more serious.
+
+## 6. Important Safety Precautions
+
+- Never ignore red warning lights.
+- Do not continue driving with low oil pressure.
+- Stop safely if the engine overheats.
+- Do not drive if the braking system is unsafe.
+- Never open a hot radiator cap.
+- Consult the vehicle owner's manual.
+- Seek professional assistance when warning lights remain illuminated.
+
+## 7. Disclaimer
+
+This document provides general educational information about vehicle dashboard warning lights.
+
+Warning light colours, symbols and meanings may vary between vehicle manufacturers and models.
+
+Always consult the vehicle owner's manual and seek professional assistance when necessary. This information should not replace a proper vehicle inspection or diagnosis.

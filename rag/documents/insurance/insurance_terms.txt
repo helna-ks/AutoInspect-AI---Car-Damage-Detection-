@@ -1,0 +1,227 @@
+ IMPORTANT CAR INSURANCE TERMS
+
+ 1. Insurance Premium
+
+An insurance premium is the amount of money a vehicle owner pays to an insurance company to purchase or renew an insurance policy.
+
+The premium may depend on:
+- Vehicle make and model.
+- Vehicle age.
+- Insured Declared Value (IDV).
+- Type of insurance coverage.
+- Selected add-on covers.
+- Applicable rating factors.
+
+Example:
+
+If a vehicle owner pays Rs. 8,000 annually for car insurance, Rs. 8,000 is the annual insurance premium.
+
+ 2. Insured Declared Value (IDV)
+
+Insured Declared Value (IDV) represents the insured value assigned to a vehicle for certain insurance purposes, particularly total loss and theft claims.
+
+IDV is generally calculated using the vehicle's listed selling price and applicable depreciation, subject to insurance rules and policy conditions.
+
+Important points:
+- IDV influences the own-damage premium.
+- IDV is relevant when assessing total loss and theft claims.
+- IDV is not necessarily the actual resale value of a vehicle.
+- A higher IDV may result in a higher premium.
+
+Example:
+
+If a vehicle has an IDV of Rs. 5,00,000, this is its declared insured value under the policy. It does not mean that the insurer will automatically pay Rs. 5,00,000 for every damage claim.
+
+ 3. Deductible
+
+A deductible is the portion of an admissible insurance claim that the policyholder must pay.
+
+The insurer pays the remaining admissible amount after applicable deductions and policy conditions.
+
+Example:
+
+Suppose:
+- Approved repair expense: Rs. 20,000.
+- Applicable deductible: Rs. 2,000.
+
+The insurer's payable amount may be Rs. 18,000, assuming no other deductions or exclusions apply.
+
+ 4. Compulsory Deductible
+
+A compulsory deductible is a fixed amount that the policyholder must bear for an eligible claim, according to applicable insurance rules and policy conditions.
+
+It is generally mandatory and cannot be removed simply by choosing not to pay it.
+
+The applicable amount depends on the vehicle and relevant regulations.
+
+ 5. Voluntary Deductible
+
+A voluntary deductible is an additional amount that the policyholder voluntarily agrees to pay towards a claim.
+
+Choosing a higher voluntary deductible may reduce the insurance premium.
+
+However, the policyholder must pay a larger share of an admissible claim.
+
+Example:
+
+If the compulsory deductible is Rs. 1,000 and the voluntary deductible is Rs. 2,000, the policyholder may have to bear Rs. 3,000 in total deductible amounts for an eligible claim, subject to policy terms.
+
+6. No Claim Bonus (NCB)
+
+No Claim Bonus (NCB) is a renewal benefit offered to eligible policyholders for not making claims during the relevant policy period.
+
+Important points:
+- NCB generally applies to the own-damage premium.
+- It rewards eligible claim-free policy periods.
+- It can increase with consecutive eligible claim-free years.
+- Making a claim may affect the accumulated NCB.
+- NCB belongs to the policyholder rather than the vehicle and may be transferable when changing vehicles, subject to insurer requirements.
+
+Example:
+
+A vehicle owner who completes an eligible policy period without making a claim may receive an NCB benefit at renewal.
+
+ 7. Depreciation
+
+Depreciation refers to the reduction in the value of vehicle parts due to age, usage and wear.
+
+During certain insurance claim settlements, depreciation may be deducted from the cost of replaced parts.
+
+Example:
+
+If a replacement part costs Rs. 10,000 and an applicable depreciation deduction is Rs. 2,000, the admissible amount for that part may be Rs. 8,000 before other deductions.
+
+ 8. Zero Depreciation Cover
+
+Zero Depreciation Cover is an optional add-on that helps reduce or eliminate applicable depreciation deductions on eligible replaced parts during covered claims.
+
+Benefits may include:
+- Reduced depreciation deductions.
+- Lower out-of-pocket repair expenses.
+- Additional financial protection for eligible accidental damage.
+
+The add-on has conditions, exclusions and limitations that vary between insurers.
+
+ 9. Own-Damage Insurance
+
+Own-damage insurance covers specified damage or loss to the insured vehicle.
+
+Depending on the policy, it may cover:
+- Accidental damage.
+- Fire.
+- Theft.
+- Flood damage.
+- Certain natural disasters.
+- Other specified insured events.
+
+It does not automatically include third-party liability coverage.
+
+ 10. Third-Party Insurance
+
+Third-party insurance provides protection against specified legal liabilities arising from injury, death or property damage caused to another person by the insured vehicle.
+
+It is a mandatory insurance requirement for vehicles used in public places in India, subject to applicable law.
+
+It does not generally cover accidental damage to the policyholder's own vehicle.
+
+ 11. Comprehensive Insurance
+
+Comprehensive or package car insurance generally combines third-party liability coverage with own-damage protection.
+
+It may cover:
+- Accidental damage to the insured vehicle.
+- Theft.
+- Fire.
+- Specified natural disasters.
+- Third-party liabilities.
+
+The actual coverage depends on policy wording and selected benefits.
+
+ 12. Policy Exclusions
+
+Policy exclusions are situations, losses or expenses that an insurance company does not cover under a particular policy.
+
+Common examples may include:
+- Normal wear and tear.
+- Routine maintenance expenses.
+- Certain mechanical breakdowns.
+- Damage occurring under excluded circumstances.
+- Driving without a valid licence.
+- Driving under the influence of prohibited substances.
+
+The exact exclusions must be checked in the policy document.
+
+ 13. Cashless Claim
+
+A cashless claim is a claim settlement arrangement generally available at an insurer's approved network garage.
+
+The insurer pays its approved share of the repair bill directly to the garage.
+
+The vehicle owner pays applicable deductibles and expenses not covered by the policy.
+
+ 14. Reimbursement Claim
+
+A reimbursement claim is a settlement process in which the policyholder initially pays the repair expenses and subsequently requests reimbursement from the insurance company.
+
+The insurer reviews the documents and reimburses the admissible amount according to policy conditions.
+
+ 15. Policy Period
+
+The policy period is the duration during which an insurance policy remains active.
+
+It includes:
+- Policy start date.
+- Policy expiry date.
+
+Claims arising outside the applicable coverage period may not be covered.
+
+Vehicle owners should renew their insurance policies before expiry.
+
+ 16. Add-on Covers
+
+Add-on covers are optional benefits that provide additional protection beyond the basic insurance policy.
+
+Examples include:
+- Zero Depreciation Cover.
+- Engine Protection Cover.
+- Roadside Assistance.
+- Return to Invoice Cover.
+- Consumables Cover.
+- Tyre Protection Cover.
+
+Add-ons require additional premium and are subject to eligibility and policy conditions.
+
+ 17. Total Loss
+
+Total loss generally refers to a situation where the vehicle is so severely damaged that the applicable repair or reinstatement cost meets the policy's total-loss criteria.
+
+The insurer assesses the damage according to the policy conditions.
+
+The settlement amount depends on the applicable IDV, policy terms, deductibles and other relevant conditions.
+
+ 18. Constructive Total Loss (CTL)
+
+Constructive Total Loss refers to a situation where the assessed cost of retrieval and/or repair exceeds the applicable percentage of IDV specified in the motor insurance policy.
+
+In such cases, the vehicle may be treated as a constructive total loss according to the policy conditions.
+
+ 19. Surveyor
+
+A surveyor is a qualified professional appointed to assess and inspect vehicle damage for an insurance claim.
+
+The surveyor may:
+- Inspect the damaged vehicle.
+- Assess the extent of damage.
+- Examine repair estimates.
+- Prepare an assessment report.
+- Provide findings to the insurance company.
+
+The insurer uses the assessment and policy conditions when deciding the claim.
+
+ 20. Important Reminder
+
+Insurance terminology can vary between insurance products and companies.
+
+The meaning of a term should always be understood in the context of the applicable policy wording.
+
+This document provides general educational information and should not be treated as a guarantee of insurance coverage or claim settlement.

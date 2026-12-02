@@ -1,0 +1,216 @@
+# Common Car Problems and Troubleshooting
+
+## 1. Introduction
+
+Car troubleshooting means identifying possible reasons for a vehicle problem and understanding what action should be taken.
+
+A car may develop problems related to its engine, battery, tyres, brakes, cooling system, or electrical components.
+
+This guide explains common car problems and basic safety precautions. It provides general information and does not replace professional vehicle inspection.
+
+## 2. Car Engine Not Starting
+
+A car may fail to start for several reasons.
+
+**Possible causes:**
+- Weak or discharged battery.
+- Loose or corroded battery connections.
+- Empty fuel tank.
+- Faulty starter motor.
+- Ignition system problems.
+- Fuel system problems.
+
+**Basic checks:**
+- Check whether sufficient fuel is available.
+- Observe whether dashboard lights turn on.
+- Listen for clicking sounds when turning the key or pressing the start button.
+- Check for loose or visibly corroded battery terminals.
+
+**Recommended action:**
+If the battery appears weak, contact roadside assistance or a qualified technician. Avoid repeatedly attempting to start the vehicle.
+
+## 3. Car Overheating
+
+Engine overheating occurs when the engine temperature rises above its normal operating range.
+
+**Possible causes:**
+- Low coolant level.
+- Coolant leakage.
+- Faulty radiator.
+- Cooling fan problems.
+- Damaged thermostat.
+- Water pump failure.
+
+**Warning signs:**
+- Temperature warning light turns on.
+- Temperature gauge enters the red zone.
+- Steam appears from the engine compartment.
+- Unusual smell from the engine area.
+
+**Recommended action:**
+- Stop the vehicle in a safe location.
+- Switch off the engine.
+- Allow the engine to cool completely.
+- Never open the radiator cap while the engine is hot.
+- Contact a qualified mechanic if the problem continues.
+
+Driving an overheating vehicle can cause serious engine damage.
+
+## 4. Battery Problems
+
+A weak or discharged battery can prevent the vehicle from starting.
+
+**Common symptoms:**
+- Engine cranks slowly.
+- Dashboard lights become dim.
+- Clicking sound when starting.
+- Electrical components stop working.
+- Battery warning light appears.
+
+**Possible causes:**
+- Old battery.
+- Leaving headlights switched on.
+- Loose battery connections.
+- Faulty alternator.
+- Electrical system problems.
+
+**Recommended action:**
+Have the battery and charging system tested by a qualified technician. Jump-starting should only be performed according to the vehicle manufacturer's instructions.
+
+## 5. Tyre Problems
+
+Tyres may lose air pressure because of punctures, damaged valves, leaks, or temperature changes.
+
+**Common symptoms:**
+- Tyre pressure warning light.
+- Vehicle pulling to one side.
+- Steering vibration.
+- Visible tyre damage.
+- Reduced tyre pressure.
+
+**Recommended action:**
+- Reduce speed and stop in a safe place.
+- Inspect the tyre visually without touching exposed damaged areas.
+- Check tyre pressure when it is safe to do so.
+- Use a spare tyre or roadside assistance when necessary.
+- Do not drive on a flat tyre.
+
+A damaged sidewall or severely damaged tyre should be inspected and replaced when necessary.
+
+## 6. Brake Problems
+
+Brakes are essential for controlling and stopping a vehicle.
+
+**Warning signs:**
+- Squeaking or grinding sounds.
+- Brake pedal feels soft.
+- Vehicle takes longer to stop.
+- Vehicle pulls to one side while braking.
+- Brake warning light appears.
+
+**Possible causes:**
+- Worn brake pads.
+- Low brake fluid.
+- Damaged brake components.
+- Brake fluid leakage.
+- Problems with the braking system.
+
+**Recommended action:**
+If braking performance is reduced, stop driving as soon as it is safe. Arrange professional inspection or roadside assistance. Never ignore brake warning signs.
+
+## 7. Unusual Sounds from the Vehicle
+
+Unusual sounds may indicate problems with different vehicle components.
+
+**Common sounds and possible causes:**
+
+- **Grinding sound:** May indicate worn brake components or mechanical problems.
+- **Squealing sound:** May be related to belts or brake components.
+- **Knocking sound:** May indicate engine or suspension problems.
+- **Clicking sound:** May be related to battery or electrical connections.
+- **Humming sound:** May indicate tyre or wheel bearing problems.
+
+The sound alone cannot confirm the exact cause. A qualified technician should inspect the vehicle.
+
+## 8. Smoke from the Vehicle
+
+Smoke from a vehicle should never be ignored.
+
+**Possible causes:**
+- White smoke: May be related to condensation or coolant entering the combustion chamber.
+- Blue smoke: May indicate engine oil burning.
+- Black smoke: May indicate an improper fuel-air mixture or engine management problem.
+
+Smoke from the engine compartment may also indicate overheating, an oil leak, or an electrical problem.
+
+**Recommended action:**
+Stop the vehicle safely and switch off the engine. If there is fire or heavy smoke, move away from the vehicle and contact emergency services. Do not attempt to open the hood if flames are visible.
+
+## 9. Dashboard Warning Lights
+
+Dashboard warning lights help drivers identify possible vehicle problems.
+
+Some important warning lights include:
+
+- Engine check light.
+- Battery warning light.
+- Oil pressure warning light.
+- Engine temperature warning light.
+- Brake warning light.
+- Tyre pressure monitoring system (TPMS) light.
+- ABS warning light.
+
+The meaning and urgency of a warning light depend on the vehicle. Always refer to the owner's manual.
+
+Red warning lights often indicate a problem requiring immediate attention. Flashing warning lights may also indicate an urgent issue.
+
+## 10. Air Conditioning Not Cooling
+
+A vehicle's air conditioning system may stop cooling properly.
+
+**Possible causes:**
+- Low refrigerant.
+- Dirty cabin air filter.
+- Faulty compressor.
+- Cooling fan problems.
+- Air conditioning system leakage.
+
+**Recommended action:**
+Check whether the cabin air filter needs servicing according to the manufacturer's instructions. If cooling remains poor, have the air conditioning system inspected by a qualified technician.
+
+## 11. Steering Problems
+
+Steering problems can affect vehicle control and driving safety.
+
+**Common symptoms:**
+- Steering wheel becomes difficult to turn.
+- Vehicle pulls to one side.
+- Steering wheel vibrates.
+- Unusual noises while turning.
+
+**Possible causes:**
+- Incorrect tyre pressure.
+- Wheel alignment problems.
+- Suspension damage.
+- Power steering system problems.
+
+**Recommended action:**
+Reduce speed and stop safely if steering control becomes difficult. Arrange professional inspection before continuing the journey.
+
+## 12. General Troubleshooting Safety Tips
+
+- Always park in a safe location before inspecting a vehicle.
+- Switch off the engine when required.
+- Avoid touching hot engine components.
+- Never open a hot radiator cap.
+- Do not inspect electrical components near fuel leaks.
+- Do not attempt repairs involving brakes, airbags, or high-voltage systems without proper training.
+- Use the vehicle owner's manual for model-specific instructions.
+- Contact roadside assistance when the vehicle is unsafe to drive.
+- Consult a qualified mechanic for accurate diagnosis and repair.
+
+## 13. Important Note
+
+The symptoms described in this document are general indicators and do not confirm a specific mechanical fault.
+
+The AutoInspect AI chatbot can provide general troubleshooting information, explain possible causes, and recommend safe next steps. It cannot replace a professional mechanic, physical vehicle inspection, or manufacturer guidance.

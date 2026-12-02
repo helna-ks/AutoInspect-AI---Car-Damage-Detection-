@@ -1,0 +1,156 @@
+# BRAKE MAINTENANCE - CAR MAINTENANCE GUIDE
+
+## 1. What is a Car Brake System?
+
+A car brake system is an important safety system that helps slow down or stop a moving vehicle.
+
+It allows the driver to control vehicle speed and prevent accidents.
+
+Common brake system components include:
+- Brake pedal
+- Brake pads
+- Brake discs or rotors
+- Brake calipers
+- Brake fluid
+- Brake lines
+- Brake master cylinder
+
+## 2. Why is Brake Maintenance Important?
+
+Regular brake maintenance is important because it:
+
+- Helps maintain safe stopping performance.
+- Reduces the risk of brake failure.
+- Improves vehicle control.
+- Helps identify worn or damaged components.
+- Prevents further damage to the braking system.
+- Supports overall road safety.
+
+## 3. Common Types of Brake Systems
+
+### Disc Brakes
+
+Disc brakes use brake pads that press against a rotating disc or rotor to slow down the vehicle.
+
+They are commonly used on the front wheels and many modern vehicles use them on all four wheels.
+
+### Drum Brakes
+
+Drum brakes use brake shoes that press against the inside surface of a rotating drum.
+
+They are commonly found on the rear wheels of some vehicles.
+
+### Anti-lock Braking System (ABS)
+
+ABS is a safety system designed to help prevent the wheels from locking during hard braking.
+
+It helps the driver maintain steering control during emergency braking situations.
+
+## 4. Common Signs of Brake Problems
+
+Watch for these warning signs:
+
+- Squeaking or grinding noises while braking.
+- Brake pedal feeling soft or spongy.
+- Vehicle taking longer to stop.
+- Steering wheel vibration during braking.
+- Vehicle pulling to one side while braking.
+- Brake warning light appearing on the dashboard.
+- Burning smell after braking.
+- Brake pedal becoming unusually hard.
+
+These symptoms may indicate different brake system problems and require professional inspection.
+
+## 5. Common Causes of Brake Problems
+
+Brake problems may occur due to:
+
+- Worn brake pads.
+- Damaged brake discs or rotors.
+- Low brake fluid.
+- Brake fluid leakage.
+- Damaged brake lines.
+- Faulty brake calipers.
+- Overheating of braking components.
+- Lack of regular maintenance.
+
+## 6. What are Brake Pads?
+
+Brake pads are components that create friction against brake discs to slow down or stop the vehicle.
+
+Over time, brake pads wear down and require replacement.
+
+Signs of worn brake pads include:
+
+- Squealing noises.
+- Grinding sounds.
+- Reduced braking performance.
+- Brake pad warning indicators, if fitted.
+
+Brake pads should be inspected and replaced according to the manufacturer's recommendations.
+
+## 7. What is Brake Fluid?
+
+Brake fluid is a hydraulic fluid that transfers force from the brake pedal to the braking components.
+
+It is essential for proper brake operation.
+
+Brake fluid maintenance includes:
+
+- Checking the brake fluid level.
+- Inspecting for fluid leaks.
+- Using the correct fluid specification.
+- Replacing brake fluid according to the manufacturer's service schedule.
+
+Never mix incompatible brake fluids.
+
+## 8. Common Brake Maintenance Practices
+
+- Inspect brake pads regularly.
+- Check brake discs for wear and damage.
+- Check brake fluid levels.
+- Inspect brake lines for leakage.
+- Pay attention to unusual braking sounds.
+- Follow the recommended brake fluid replacement schedule.
+- Have the braking system inspected during regular servicing.
+
+## 9. What Does an ABS Warning Light Mean?
+
+The ABS warning light indicates a possible problem with the Anti-lock Braking System.
+
+If the ABS warning light remains illuminated, the ABS function may not operate correctly.
+
+The conventional braking system may still work, but the vehicle requires professional inspection.
+
+If the red brake warning light appears, especially with unusual pedal behaviour or reduced braking performance, stop safely and seek assistance.
+
+## 10. When Should Brake Pads Be Replaced?
+
+Brake pads may require replacement when:
+
+- Their thickness reaches the manufacturer's minimum limit.
+- A wear indicator produces a warning.
+- Grinding noises occur.
+- Braking performance becomes reduced.
+- A technician identifies excessive wear.
+
+Replacement intervals depend on driving conditions, vehicle type and braking habits.
+
+## 11. Important Brake Safety Precautions
+
+- Never ignore unusual brake noises.
+- Do not drive if braking performance is significantly reduced.
+- Do not continue driving with suspected brake fluid leakage.
+- Avoid delaying brake inspections.
+- Use compatible replacement brake components.
+- Consult a qualified mechanic for brake repairs.
+
+If the brakes fail or become unsafe, stop driving as soon as it is safe and arrange professional assistance.
+
+## 12. Disclaimer
+
+This document provides general vehicle brake maintenance information.
+
+Brake system designs, maintenance requirements and replacement intervals vary between vehicles.
+
+Always follow the vehicle manufacturer's owner's manual and consult a qualified automotive technician for brake inspection and repairs.

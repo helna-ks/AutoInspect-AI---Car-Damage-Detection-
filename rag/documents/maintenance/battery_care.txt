@@ -1,0 +1,121 @@
+# Car Battery Care and Maintenance
+
+## 1. What Does a Car Battery Do?
+
+A car battery is an important part of a vehicle's electrical system. It stores electrical energy and supplies power to start the engine and operate electrical components.
+
+The battery helps operate:
+- Starter motor
+- Headlights and interior lights
+- Dashboard and electronic systems
+- Music system
+- Central locking system
+- Other electrical accessories
+
+The alternator generally recharges the battery while the engine is running.
+
+## 2. Common Types of Car Batteries
+
+### Lead-Acid Battery
+Lead-acid batteries are commonly used in conventional vehicles. They store electrical energy through a chemical reaction.
+
+### AGM Battery
+Absorbent Glass Mat (AGM) batteries are designed for vehicles with higher electrical demands and certain start-stop systems.
+
+### EFB Battery
+Enhanced Flooded Batteries (EFB) are used in some vehicles with start-stop technology.
+
+The correct battery type depends on the vehicle manufacturer's specifications.
+
+## 3. Signs of a Weak or Failing Battery
+
+Common warning signs include:
+
+- The engine takes longer than usual to start.
+- The headlights appear dim.
+- Clicking sounds occur when trying to start the engine.
+- Dashboard lights behave unusually.
+- Electrical accessories do not work properly.
+- A battery warning light appears on the dashboard.
+- The battery needs frequent jump-starting.
+
+These symptoms can also be caused by problems with the starter motor, alternator, wiring, or other electrical components.
+
+## 4. Common Causes of Battery Problems
+
+A car battery may become weak or fail because of:
+
+- Leaving headlights or interior lights switched on.
+- Age and normal battery wear.
+- Frequent short-distance driving.
+- Extreme hot or cold temperatures.
+- Corroded or loose battery terminals.
+- Faulty alternator or charging system.
+- Excessive use of electrical accessories when the engine is off.
+
+## 5. How to Maintain a Car Battery
+
+Follow these basic maintenance practices:
+
+- Check the battery periodically for visible damage.
+- Keep battery terminals clean and properly connected.
+- Make sure the battery is securely fitted.
+- Avoid leaving electrical accessories switched on when the engine is off.
+- Drive the vehicle regularly, following the manufacturer's recommendations.
+- Get the battery and charging system tested when starting problems occur.
+- Replace an old or weak battery when necessary.
+
+Do not open a sealed battery or attempt repairs without proper knowledge.
+
+## 6. Battery Terminal Corrosion
+
+Battery terminals may develop white, blue, or greenish deposits.
+
+Corrosion can affect the electrical connection and make starting difficult.
+
+Recommended precautions:
+- Inspect terminals periodically.
+- Do not touch battery deposits with bare hands.
+- Avoid connecting metal objects across the battery terminals.
+- Ask a qualified technician to clean heavily corroded terminals.
+
+## 7. What to Do When the Battery Is Dead
+
+If the vehicle does not start because of a weak battery:
+
+1. Switch off unnecessary electrical accessories.
+2. Check the vehicle owner's manual.
+3. Contact roadside assistance if you are unsure what to do.
+4. Use jump-starting equipment only when it is suitable for your vehicle and you understand the correct procedure.
+5. Get the battery and charging system tested after the vehicle starts.
+
+Never attempt to jump-start a battery that is damaged, leaking, swollen, or frozen.
+
+Incorrect jump-start connections can cause sparks, electrical damage, or injury. Hybrid and electric vehicles may have special procedures. Never attempt to jump-start their high-voltage battery.
+
+## 8. When Should a Car Battery Be Replaced?
+
+A battery may need replacement when:
+
+- It repeatedly fails to start the vehicle.
+- A battery test shows that it cannot hold sufficient charge.
+- The battery is physically damaged or leaking.
+- The battery has reached the end of its useful life.
+
+Battery life varies depending on battery type, driving conditions, climate, and maintenance.
+
+Always select a replacement battery that matches the vehicle manufacturer's specifications.
+
+Used batteries should be given to an authorised battery dealer or recycling facility. Do not dispose of them with ordinary household waste.
+
+## 9. Important Safety Advice
+
+- Keep flames and sparks away from batteries.
+- Wear suitable eye and hand protection when handling a battery.
+- Avoid contact with battery acid.
+- Never place metal tools across battery terminals.
+- Consult a qualified technician if you notice swelling, leakage, or unusual smells.
+
+## 10. Disclaimer
+
+This document provides general car battery maintenance information. Battery requirements and procedures vary between vehicles. Always follow the vehicle manufacturer's owner's manual and consult a qualified technician for battery testing, replacement, or electrical repairs.

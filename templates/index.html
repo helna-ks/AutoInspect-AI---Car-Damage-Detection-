@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AutoInspect AI | Smart Vehicle Intelligence</title>
+
+    <meta name="description"
+          content="AI-powered vehicle damage detection and intelligent automotive inspection.">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+          rel="stylesheet">
+</head>
+
+<body class="ai-home">
+
+    <!-- NAVBAR -->
+    <header class="ai-navbar">
+
+        <div class="ai-nav-container">
+
+            <a href="/" class="ai-logo">
+                <div class="ai-logo-icon">A</div>
+
+                <div class="ai-logo-text">
+                    <span>AutoInspect</span>
+                    <small>INTELLIGENCE</small>
+                </div>
+            </a>
+
+            <nav class="ai-nav-links">
+                <a href="/" class="active">Home</a>
+
+                <a href="{{ url_for('detection') }}">
+                    Damage Detection
+                </a>
+
+                <a href="{{ url_for('assistant') }}">
+                    AI Assistant
+                </a>
+            </nav>
+
+            <a href="{{ url_for('detection') }}"
+               class="ai-nav-button">
+                Start Inspection
+                <span>↗</span>
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO -->
+    <main>
+
+        <section class="ai-hero">
+
+            <div class="ai-hero-grid"></div>
+
+            <div class="ai-hero-container">
+
+                <!-- LEFT CONTENT -->
+                <div class="ai-hero-content">
+
+                    <div class="ai-eyebrow">
+
+                        <span class="ai-live-dot"></span>
+
+                        NEXT GENERATION VEHICLE INTELLIGENCE
+
+                    </div>
+
+                    <h1>
+                        Your vehicle.
+
+                        <span class="ai-gradient-text">
+                            Understood
+                        </span>
+
+                        by AI.
+                    </h1>
+
+                    <p class="ai-hero-description">
+
+                        Experience intelligent automotive inspection.
+                        Detect damage, analyze vehicle conditions, and
+                        get smart automotive assistance powered by AI.
+
+                    </p>
+
+
+                    <!-- BUTTONS -->
+                    <div class="ai-hero-buttons">
+
+                        <a href="{{ url_for('detection') }}"
+                           class="ai-primary-button">
+
+                            <span>Start AI Inspection</span>
+
+                            <span class="button-arrow">→</span>
+
+                        </a>
+
+                        <a href="{{ url_for('assistant') }}"
+                           class="ai-secondary-button">
+
+                            <span class="play-icon">✦</span>
+
+                            Explore AI Assistant
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- FEATURES -->
+                    <div class="ai-hero-features">
+
+                        <div class="ai-feature">
+                            <span>✓</span>
+                            AI Vision Detection
+                        </div>
+
+                        <div class="ai-feature">
+                            <span>✓</span>
+                            Fast Analysis
+                        </div>
+
+                        <div class="ai-feature">
+                            <span>✓</span>
+                            Smart Assistance
+                        </div>
+
+                    </div>
+
+
+                    <!-- TRUST -->
+                    <div class="ai-trust">
+
+                        <div class="ai-trust-icon">
+                            ◈
+                        </div>
+
+                        <div>
+                            <strong>Powered by Computer Vision</strong>
+
+                            <p>
+                                Intelligent vehicle damage analysis
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT VISUAL -->
+                <div class="ai-hero-visual">
+
+                    <div class="ai-orbit ai-orbit-one"></div>
+                    <div class="ai-orbit ai-orbit-two"></div>
+
+                    <div class="ai-visual-glow"></div>
+
+
+                    <!-- MAIN INSPECTION PANEL -->
+                    <div class="ai-inspection-panel">
+
+                        <div class="ai-panel-header">
+
+                            <div>
+                                <span class="ai-panel-label">
+                                    AI VISION SYSTEM
+                                </span>
+
+                                <h3>Vehicle Analysis</h3>
+                            </div>
+
+                            <div class="ai-status">
+
+                                <span class="ai-live-dot"></span>
+
+                                LIVE
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- CAR -->
+                        <div class="ai-car-scanner">
+
+                            <div class="ai-scan-line"></div>
+
+                            <svg viewBox="0 0 600 350"
+                                 xmlns="http://www.w3.org/2000/svg"
+                                 class="ai-car-svg">
+
+                                <defs>
+
+                                    <linearGradient id="bodyGradient"
+                                                    x1="0" y1="0"
+                                                    x2="0" y2="1">
+
+                                        <stop offset="0%"
+                                              stop-color="#64748b"/>
+
+                                        <stop offset="45%"
+                                              stop-color="#334155"/>
+
+                                        <stop offset="100%"
+                                              stop-color="#111827"/>
+
+                                    </linearGradient>
+
+                                    <linearGradient id="windowGradient"
+                                                    x1="0" y1="0"
+                                                    x2="1" y2="1">
+
+                                        <stop offset="0%"
+                                              stop-color="#0ea5e9"/>
+
+                                        <stop offset="100%"
+                                              stop-color="#0f172a"/>
+
+                                    </linearGradient>
+
+                                    <linearGradient id="lightGradient"
+                                                    x1="0" y1="0"
+                                                    x2="1" y2="0">
+
+                                        <stop offset="0%"
+                                              stop-color="#38bdf8"/>
+
+                                        <stop offset="100%"
+                                              stop-color="#818cf8"/>
+
+                                    </linearGradient>
+
+                                </defs>
+
+
+                                <!-- GROUND -->
+                                <ellipse cx="300"
+                                         cy="285"
+                                         rx="230"
+                                         ry="25"
+                                         fill="#020617"
+                                         opacity="0.8"/>
+
+
+                                <!-- CAR BODY -->
+                                <path d="
+                                    M85 225
+                                    L105 175
+                                    L160 145
+                                    L195 95
+                                    Q220 75 265 75
+                                    L350 75
+                                    Q395 80 435 120
+                                    L480 160
+                                    L510 205
+                                    L520 240
+                                    L80 240
+                                    Z"
+                                      fill="url(#bodyGradient)"
+                                      stroke="#64748b"
+                                      stroke-width="3"/>
+
+
+                                <!-- WINDOWS -->
+                                <path d="
+                                    M180 145
+                                    L210 105
+                                    Q230 90 265 90
+                                    L345 90
+                                    Q380 95 410 130
+                                    L430 145
+                                    Z"
+                                      fill="url(#windowGradient)"
+                                      stroke="#38bdf8"
+                                      stroke-width="2"/>
+
+
+                                <!-- WINDOW DIVIDER -->
+                                <line x1="310"
+                                      y1="95"
+                                      x2="310"
+                                      y2="145"
+                                      stroke="#64748b"
+                                      stroke-width="4"/>
+
+
+                                <!-- DOORS -->
+                                <line x1="310"
+                                      y1="150"
+                                      x2="310"
+                                      y2="225"
+                                      stroke="#64748b"
+                                      stroke-width="2"/>
+
+                                <line x1="420"
+                                      y1="150"
+                                      x2="420"
+                                      y2="220"
+                                      stroke="#64748b"
+                                      stroke-width="2"/>
+
+
+                                <!-- HANDLES -->
+                                <rect x="340"
+                                      y="170"
+                                      width="35"
+                                      height="7"
+                                      rx="3"
+                                      fill="#cbd5e1"/>
+
+
+                                <!-- FRONT LIGHT -->
+                                <path d="M465 165
+                                         L490 180
+                                         L500 200
+                                         L470 195"
+                                      fill="url(#lightGradient)"/>
+
+
+                                <!-- REAR LIGHT -->
+                                <path d="M100 175
+                                         L125 165
+                                         L135 195
+                                         L110 205"
+                                      fill="#ef4444"/>
+
+
+                                <!-- DAMAGE -->
+                                <path d="M120 175
+                                         L145 168
+                                         L160 190
+                                         L135 205"
+                                      fill="#ef4444"
+                                      opacity="0.7"/>
+
+
+                                <!-- SCAN BOX -->
+                                <rect x="355"
+                                      y="165"
+                                      width="115"
+                                      height="60"
+                                      fill="none"
+                                      stroke="#38bdf8"
+                                      stroke-width="2"
+                                      stroke-dasharray="8 6"/>
+
+
+                                <!-- DETECTION -->
+                                <circle cx="410"
+                                        cy="195"
+                                        r="6"
+                                        fill="#38bdf8"/>
+
+
+                                <!-- LABEL -->
+                                <rect x="355"
+                                      y="140"
+                                      width="130"
+                                      height="24"
+                                      rx="5"
+                                      fill="#0284c7"/>
+
+                                <text x="420"
+                                      y="156"
+                                      text-anchor="middle"
+                                      font-size="11"
+                                      font-weight="bold"
+                                      fill="white">
+
+                                    DAMAGE DETECTED
+
+                                </text>
+
+
+                                <!-- LEFT WHEEL -->
+                                <circle cx="185"
+                                        cy="240"
+                                        r="50"
+                                        fill="#020617"/>
+
+                                <circle cx="185"
+                                        cy="240"
+                                        r="35"
+                                        fill="#334155"/>
+
+                                <circle cx="185"
+                                        cy="240"
+                                        r="23"
+                                        fill="#64748b"/>
+
+                                <circle cx="185"
+                                        cy="240"
+                                        r="10"
+                                        fill="#cbd5e1"/>
+
+
+                                <!-- RIGHT WHEEL -->
+                                <circle cx="425"
+                                        cy="240"
+                                        r="50"
+                                        fill="#020617"/>
+
+                                <circle cx="425"
+                                        cy="240"
+                                        r="35"
+                                        fill="#334155"/>
+
+                                <circle cx="425"
+                                        cy="240"
+                                        r="23"
+                                        fill="#64748b"/>
+
+                                <circle cx="425"
+                                        cy="240"
+                                        r="10"
+                                        fill="#cbd5e1"/>
+
+                            </svg>
+
+
+                            <!-- SCAN CORNERS -->
+                            <div class="scan-corner scan-top-left"></div>
+                            <div class="scan-corner scan-top-right"></div>
+                            <div class="scan-corner scan-bottom-left"></div>
+                            <div class="scan-corner scan-bottom-right"></div>
+
+                        </div>
+
+
+                        <!-- RESULTS -->
+                        <div class="ai-analysis-results">
+
+                            <div class="ai-result-card">
+
+                                <div class="ai-result-icon damage">
+                                    ⚠
+                                </div>
+
+                                <div class="ai-result-info">
+
+                                    <small>DETECTED CONDITION</small>
+
+                                    <strong>Body Damage</strong>
+
+                                </div>
+
+                                <span class="ai-result-tag">
+                                    02 Areas
+                                </span>
+
+                            </div>
+
+
+                            <div class="ai-result-card">
+
+                                <div class="ai-result-icon accuracy">
+                                    ◈
+                                </div>
+
+                                <div class="ai-result-info">
+
+                                    <small>MODEL CONFIDENCE</small>
+
+                                    <strong>96.8%</strong>
+
+                                </div>
+
+                                <div class="ai-confidence">
+
+                                    <div></div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- PANEL FOOTER -->
+                        <div class="ai-panel-footer">
+
+                            <span class="ai-footer-indicator"></span>
+
+                            AI SYSTEM OPERATIONAL
+
+                            <span class="ai-footer-time">
+                                READY
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- FLOATING CARD -->
+                    <div class="ai-floating-card">
+
+                        <div class="ai-floating-icon">
+                            ✦
+                        </div>
+
+                        <div>
+
+                            <strong></strong>
+
+                            <p></p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- FLOATING SCORE -->
+                    <div class="ai-floating-score">
+
+                        <div class="score-circle">
+
+                            <span>96</span>
+
+                            <small>%</small>
+
+                        </div>
+
+                        <div>
+
+                            <strong>AI Accuracy</strong>
+
+                            <p>Smart Detection</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="ai-stats">
+
+            <div class="ai-stats-container">
+
+                <div class="ai-stat">
+
+                    <span class="ai-stat-icon">◈</span>
+
+                    <div>
+                        <h3>AI</h3>
+                        <p>Powered Intelligence</p>
+                    </div>
+
+                </div>
+
+                <div class="ai-stat">
+
+                    <span class="ai-stat-icon">⌘</span>
+
+                    <div>
+                        <h3>YOLO</h3>
+                        <p>Vision Detection</p>
+                    </div>
+
+                </div>
+
+                <div class="ai-stat">
+
+                    <span class="ai-stat-icon">⚡</span>
+
+                    <div>
+                        <h3>Fast</h3>
+                        <p>Vehicle Analysis</p>
+                    </div>
+
+                </div>
+
+                <div class="ai-stat">
+
+                    <span class="ai-stat-icon">∞</span>
+
+                    <div>
+                        <h3>24/7</h3>
+                        <p>Smart Assistance</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURES -->
+        <section class="ai-features">
+
+            <div class="ai-section-heading">
+
+                <span class="ai-section-tag">
+                    INTELLIGENT TECHNOLOGY
+                </span>
+
+                <h2>
+                    Everything your vehicle needs.
+
+                    <span>Powered by intelligence.</span>
+                </h2>
+
+                <p>
+                    Discover a smarter way to inspect, understand,
+                    and maintain your vehicle.
+                </p>
+
+            </div>
+
+
+            <div class="ai-feature-grid">
+
+                <!-- FEATURE 1 -->
+                <div class="ai-feature-card">
+
+                    <div class="ai-feature-card-top">
+
+                        <div class="ai-feature-icon blue">
+                            ◈
+                        </div>
+
+                        <span class="ai-card-number">
+                            01
+                        </span>
+
+                    </div>
+
+                    <h3>AI Damage Detection</h3>
+
+                    <p>
+                        Identify scratches, dents, and visible vehicle
+                        damage with intelligent computer vision.
+                    </p>
+
+                    <a href="{{ url_for('detection') }}">
+                        Explore Detection
+                        <span>→</span>
+                    </a>
+
+                </div>
+
+
+                <!-- FEATURE 2 -->
+                <div class="ai-feature-card">
+
+                    <div class="ai-feature-card-top">
+
+                        <div class="ai-feature-icon purple">
+                            ✦
+                        </div>
+
+                        <span class="ai-card-number">
+                            02
+                        </span>
+
+                    </div>
+
+                    <h3>AI Automotive Assistant</h3>
+
+                    <p>
+                        Get intelligent guidance on vehicle maintenance,
+                        repairs, damage, and automotive questions.
+                    </p>
+
+                    <a href="{{ url_for('assistant') }}">
+                        Explore Assistant
+                        <span>→</span>
+                    </a>
+
+                </div>
+
+
+                <!-- FEATURE 3 -->
+                <div class="ai-feature-card">
+
+                    <div class="ai-feature-card-top">
+
+                        <div class="ai-feature-icon cyan">
+                            ⚡
+                        </div>
+
+                        <span class="ai-card-number">
+                            03
+                        </span>
+
+                    </div>
+
+                    <h3>Instant Analysis</h3>
+
+                    <p>
+                        Analyze vehicle images and receive results
+                        through a simple and efficient workflow.
+                    </p>
+
+                    <a href="{{ url_for('detection') }}">
+                        Start Analysis
+                        <span>→</span>
+                    </a>
+
+                </div>
+
+
+                <!-- FEATURE 4 -->
+                <div class="ai-feature-card">
+
+                    <div class="ai-feature-card-top">
+
+                        <div class="ai-feature-icon green">
+                            ✓
+                        </div>
+
+                        <span class="ai-card-number">
+                            04
+                        </span>
+
+                    </div>
+
+                    <h3>Smart Insights</h3>
+
+                    <p>
+                        Understand detected conditions and explore
+                        useful information about your vehicle.
+                    </p>
+
+                    <a href="{{ url_for('assistant') }}">
+                        Get Insights
+                        <span>→</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CTA -->
+        <section class="ai-cta">
+
+            <div class="ai-cta-glow"></div>
+
+            <div class="ai-cta-content">
+
+                <span class="ai-section-tag">
+                    START YOUR JOURNEY
+                </span>
+
+                <h2>
+                    The future of vehicle inspection
+
+                    <span>starts here.</span>
+                </h2>
+
+                <p>
+                    Bring intelligence to your vehicle inspection
+                    experience with AutoInspect AI.
+                </p>
+
+                <a href="{{ url_for('detection') }}"
+                   class="ai-primary-button">
+
+                    Start Inspection
+
+                    <span class="button-arrow">→</span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="ai-footer">
+
+        <div class="ai-footer-container">
+
+            <div class="ai-footer-brand">
+
+                <a href="/" class="ai-logo">
+
+                    <div class="ai-logo-icon">A</div>
+
+                    <div class="ai-logo-text">
+                        <span>AutoInspect</span>
+                        <small>INTELLIGENCE</small>
+                    </div>
+
+                </a>
+
+                <p>
+                    Intelligent automotive inspection
+                    powered by artificial intelligence.
+                </p>
+
+            </div>
+
+
+            <div class="ai-footer-links">
+
+                <h4>Platform</h4>
+
+                <a href="/">Home</a>
+
+                <a href="{{ url_for('detection') }}">
+                    Damage Detection
+                </a>
+
+                <a href="{{ url_for('assistant') }}">
+                    AI Assistant
+                </a>
+
+            </div>
+
+
+            <div class="ai-footer-links">
+
+                <h4>Technology</h4>
+
+                <span>Computer Vision</span>
+
+                <span>YOLO Detection</span>
+
+                <span>Artificial Intelligence</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="ai-footer-bottom">
+
+            <p>© 2026 AutoInspect AI. All rights reserved.</p>
+
+            <span>Designed for intelligent mobility.</span>
+
+        </div>
+
+    </footer>
+
+
+</body>
+</html>

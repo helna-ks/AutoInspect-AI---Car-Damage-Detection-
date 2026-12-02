@@ -1,0 +1,945 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoInspect AI - Assistant</title>
+
+    <!-- Markdown and HTML sanitization -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #f4f7fb;
+            color: #1e293b;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        /* NAVBAR */
+
+        .navbar {
+            height: 70px;
+            background: #0f172a;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 35px;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        .logo span {
+            color: white;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #cbd5e1;
+            font-size: 14px;
+        }
+
+        .nav-links a:hover,
+        .nav-links .active {
+            color: #38bdf8;
+        }
+
+        /* MAIN LAYOUT */
+
+        .main-container {
+            display: flex;
+            height: calc(100vh - 70px);
+        }
+
+        /* SIDEBAR */
+
+        .sidebar {
+            width: 280px;
+            background: white;
+            border-right: 1px solid #e2e8f0;
+            padding: 25px 20px;
+            display: flex;
+            flex-direction: column;
+            flex-shrink: 0;
+        }
+
+        .new-chat-btn {
+            width: 100%;
+            padding: 13px;
+            border: none;
+            border-radius: 10px;
+            background: #0ea5e9;
+            color: white;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-bottom: 30px;
+        }
+
+        .new-chat-btn:hover {
+            background: #0284c7;
+        }
+
+        .sidebar-heading {
+            margin-bottom: 15px;
+            font-size: 12px;
+            color: #64748b;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .suggestion {
+            padding: 12px;
+            margin-bottom: 10px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            font-size: 13px;
+            color: #334155;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .suggestion:hover {
+            background: #e0f2fe;
+            border-color: #38bdf8;
+            color: #0369a1;
+        }
+
+        .sidebar-footer {
+            margin-top: auto;
+            padding: 15px;
+            background: #f1f5f9;
+            border-radius: 10px;
+            font-size: 12px;
+            color: #64748b;
+            line-height: 1.6;
+        }
+
+        /* CHAT AREA */
+
+        .chat-area {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+        }
+
+        .chat-header {
+            background: white;
+            padding: 20px 30px;
+            border-bottom: 1px solid #e2e8f0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .chat-header h2 {
+            font-size: 20px;
+            color: #0f172a;
+        }
+
+        .chat-header p {
+            font-size: 13px;
+            color: #64748b;
+            margin-top: 5px;
+        }
+
+        .status {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            color: #16a34a;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background: #22c55e;
+            border-radius: 50%;
+        }
+
+        /* MESSAGE AREA */
+
+        .messages-container {
+            flex: 1;
+            overflow-y: auto;
+            padding: 30px;
+            scroll-behavior: smooth;
+        }
+
+        .welcome {
+            max-width: 750px;
+            margin: 40px auto;
+            text-align: center;
+        }
+
+        .welcome-icon {
+            width: 70px;
+            height: 70px;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, #0ea5e9, #6366f1);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 32px;
+        }
+
+        .welcome h1 {
+            font-size: 30px;
+            color: #0f172a;
+            margin-bottom: 12px;
+        }
+
+        .welcome p {
+            color: #64748b;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        /* MESSAGES */
+
+        .message {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 25px;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .message.user {
+            flex-direction: row-reverse;
+        }
+
+        .avatar {
+            width: 38px;
+            height: 38px;
+            min-width: 38px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .bot-avatar {
+            background: #dbeafe;
+            color: #0369a1;
+        }
+
+        .user-avatar {
+            background: #0f172a;
+            color: white;
+        }
+
+        .message-content {
+            max-width: 75%;
+            padding: 16px 20px;
+            border-radius: 15px;
+            line-height: 1.7;
+            font-size: 14px;
+            overflow-wrap: anywhere;
+        }
+
+        .bot-content {
+            background: white;
+            border: 1px solid #e2e8f0;
+            color: #334155;
+            border-top-left-radius: 4px;
+        }
+
+        .user-content {
+            background: #0ea5e9;
+            color: white;
+            border-top-right-radius: 4px;
+            white-space: pre-wrap;
+        }
+
+        /* MARKDOWN */
+
+        .bot-content h1,
+        .bot-content h2,
+        .bot-content h3 {
+            margin: 15px 0 10px;
+            color: #0f172a;
+        }
+
+        .bot-content h1 {
+            font-size: 22px;
+        }
+
+        .bot-content h2 {
+            font-size: 19px;
+        }
+
+        .bot-content h3 {
+            font-size: 16px;
+        }
+
+        .bot-content p {
+            margin-bottom: 12px;
+        }
+
+        .bot-content p:last-child {
+            margin-bottom: 0;
+        }
+
+        .bot-content ul,
+        .bot-content ol {
+            margin: 10px 0 15px 25px;
+        }
+
+        .bot-content li {
+            margin-bottom: 7px;
+        }
+
+        .bot-content strong {
+            color: #0f172a;
+        }
+
+        .bot-content code {
+            background: #f1f5f9;
+            color: #0369a1;
+            padding: 3px 6px;
+            border-radius: 5px;
+            font-family: Consolas, monospace;
+        }
+
+        .bot-content pre {
+            background: #0f172a;
+            color: #e2e8f0;
+            padding: 15px;
+            border-radius: 10px;
+            overflow-x: auto;
+            margin: 12px 0;
+        }
+
+        .bot-content pre code {
+            background: transparent;
+            color: inherit;
+        }
+
+        .bot-content blockquote {
+            border-left: 4px solid #0ea5e9;
+            padding-left: 15px;
+            margin: 12px 0;
+            color: #64748b;
+        }
+
+        .bot-content a {
+            color: #0284c7;
+        }
+
+        .bot-content table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 12px 0;
+        }
+
+        .bot-content th,
+        .bot-content td {
+            border: 1px solid #e2e8f0;
+            padding: 8px;
+            text-align: left;
+        }
+
+        .bot-content th {
+            background: #f1f5f9;
+        }
+
+        /* SOURCES */
+
+        .sources {
+            margin-top: 15px;
+            padding-top: 12px;
+            border-top: 1px solid #e2e8f0;
+            font-size: 12px;
+            color: #64748b;
+        }
+
+        .sources-title {
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .source-item {
+            margin: 5px 0;
+        }
+
+        /* TYPING INDICATOR */
+
+        .typing {
+            display: flex;
+            gap: 5px;
+            padding: 5px 0;
+        }
+
+        .typing span {
+            width: 8px;
+            height: 8px;
+            background: #94a3b8;
+            border-radius: 50%;
+            animation: typing 1.2s infinite;
+        }
+
+        .typing span:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .typing span:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+
+        @keyframes typing {
+            0%, 60%, 100% {
+                transform: translateY(0);
+                opacity: 0.4;
+            }
+
+            30% {
+                transform: translateY(-5px);
+                opacity: 1;
+            }
+        }
+
+        /* INPUT AREA */
+
+        .input-area {
+            background: white;
+            border-top: 1px solid #e2e8f0;
+            padding: 20px 30px;
+        }
+
+        .input-wrapper {
+            max-width: 900px;
+            margin: auto;
+            display: flex;
+            align-items: flex-end;
+            gap: 12px;
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-radius: 15px;
+            padding: 10px;
+        }
+
+        .input-wrapper:focus-within {
+            border-color: #0ea5e9;
+            box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1);
+        }
+
+        #messageInput {
+            flex: 1;
+            border: none;
+            outline: none;
+            background: transparent;
+            resize: none;
+            font-family: inherit;
+            font-size: 14px;
+            color: #1e293b;
+            padding: 8px;
+            max-height: 120px;
+            min-height: 40px;
+        }
+
+        #messageInput::placeholder {
+            color: #94a3b8;
+        }
+
+        .send-btn {
+            width: 45px;
+            height: 45px;
+            border: none;
+            border-radius: 12px;
+            background: #0ea5e9;
+            color: white;
+            cursor: pointer;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .send-btn:hover {
+            background: #0284c7;
+        }
+
+        .send-btn:disabled {
+            background: #94a3b8;
+            cursor: not-allowed;
+        }
+
+        .input-footer {
+            max-width: 900px;
+            margin: 10px auto 0;
+            text-align: center;
+            font-size: 11px;
+            color: #94a3b8;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 768px) {
+            .navbar {
+                padding: 0 15px;
+            }
+
+            .nav-links {
+                gap: 12px;
+            }
+
+            .nav-links a {
+                font-size: 12px;
+            }
+
+            .sidebar {
+                display: none;
+            }
+
+            .chat-header {
+                padding: 15px;
+            }
+
+            .messages-container {
+                padding: 15px;
+            }
+
+            .message-content {
+                max-width: 85%;
+            }
+
+            .input-area {
+                padding: 12px;
+            }
+
+            .welcome h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">
+            AutoInspect <span>AI</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/detection">Damage Detection</a>
+            <a href="/assistant" class="active">AI Assistant</a>
+        </div>
+    </nav>
+
+    <!-- MAIN -->
+    <div class="main-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <button class="new-chat-btn" onclick="newConversation()">
+                + New Conversation
+            </button>
+
+            <div class="sidebar-heading">
+                Suggested Questions
+            </div>
+
+            <div class="suggestion"
+                 onclick="askQuestion('What should I do after a car accident?')">
+                🚗 What should I do after a car accident?
+            </div>
+
+            <div class="suggestion"
+                 onclick="askQuestion('How can I identify car damage?')">
+                🔍 How can I identify car damage?
+            </div>
+
+            <div class="suggestion"
+                 onclick="askQuestion('How do I maintain my car properly?')">
+                🔧 How do I maintain my car properly?
+            </div>
+
+            <div class="suggestion"
+                 onclick="askQuestion('How does car insurance work?')">
+                🛡️ How does car insurance work?
+            </div>
+
+            <div class="suggestion"
+                 onclick="askQuestion('Is it safe to drive with damaged brakes?')">
+                ⚠️ Is it safe to drive with damaged brakes?
+            </div>
+
+            <div class="sidebar-footer">
+                <strong>AutoInspect AI</strong><br>
+                Your intelligent vehicle damage and maintenance assistant.
+            </div>
+
+        </aside>
+
+        <!-- CHAT -->
+        <main class="chat-area">
+
+            <!-- HEADER -->
+            <div class="chat-header">
+                <div>
+                    <h2>AI Vehicle Assistant</h2>
+                    <p>Ask questions about vehicle damage, repair, maintenance and insurance.</p>
+                </div>
+
+                <div class="status">
+                    <span class="status-dot"></span>
+                    AI Online
+                </div>
+            </div>
+
+            <!-- MESSAGES -->
+            <div class="messages-container" id="messagesContainer">
+
+                <div class="welcome" id="welcomeMessage">
+                    <div class="welcome-icon">🤖</div>
+
+                    <h1>How can I help you today?</h1>
+
+                    <p>
+                        I'm your AutoInspect AI assistant.
+                        Ask me anything about car damage,
+                        vehicle maintenance, repair procedures,
+                        insurance or road safety.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- INPUT -->
+            <div class="input-area">
+
+                <div class="input-wrapper">
+
+                    <textarea
+                        id="messageInput"
+                        placeholder="Ask something about your vehicle..."
+                        rows="1"
+                    ></textarea>
+
+                    <button
+                        class="send-btn"
+                        id="sendBtn"
+                        onclick="sendMessage()"
+                        title="Send message"
+                    >
+                        ➤
+                    </button>
+
+                </div>
+
+                <div class="input-footer">
+                    AutoInspect AI may occasionally provide inaccurate information.
+                    Always consult a qualified mechanic for critical repairs.
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        const messagesContainer =
+            document.getElementById("messagesContainer");
+
+        const messageInput =
+            document.getElementById("messageInput");
+
+        const sendBtn =
+            document.getElementById("sendBtn");
+
+        let conversationHistory = [];
+
+        // MARKDOWN CONFIGURATION
+
+        marked.setOptions({
+            breaks: true,
+            gfm: true
+        });
+
+        // SEND MESSAGE
+
+        async function sendMessage() {
+
+            const message = messageInput.value.trim();
+
+            if (!message || sendBtn.disabled) {
+                return;
+            }
+
+            messageInput.value = "";
+            messageInput.style.height = "auto";
+
+            document.getElementById("welcomeMessage")?.remove();
+
+            addMessage(message, "user");
+
+            conversationHistory.push({
+                role: "user",
+                content: message
+            });
+
+            sendBtn.disabled = true;
+
+            const typingElement = showTyping();
+
+            try {
+
+                const response = await fetch("/chat", {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify({
+                        message: message,
+                        history: conversationHistory
+                    })
+                });
+
+                const data = await response.json();
+
+                typingElement.remove();
+
+                if (!response.ok) {
+                    throw new Error(
+                        data.error || "Something went wrong."
+                    );
+                }
+
+                const answer =
+                    data.answer || "I couldn't generate a response.";
+
+                addMessage(answer, "bot", data.sources || []);
+
+                conversationHistory.push({
+                    role: "assistant",
+                    content: answer
+                });
+
+            } catch (error) {
+
+                typingElement.remove();
+
+                addMessage(
+                    "Sorry, I encountered an error. Please try again.\n\n" +
+                    error.message,
+                    "bot"
+                );
+
+            } finally {
+
+                sendBtn.disabled = false;
+                messageInput.focus();
+
+            }
+        }
+
+        // ADD MESSAGE
+
+        function addMessage(text, sender, sources = []) {
+
+            const messageDiv = document.createElement("div");
+            messageDiv.className = "message " + sender;
+
+            const avatar = document.createElement("div");
+
+            avatar.className = "avatar " +
+                (sender === "bot" ? "bot-avatar" : "user-avatar");
+
+            avatar.textContent = sender === "bot" ? "AI" : "U";
+
+            const content = document.createElement("div");
+
+            content.className = "message-content " +
+                (sender === "bot" ? "bot-content" : "user-content");
+
+            if (sender === "bot") {
+
+                // Safely render Markdown
+
+                const parsedMarkdown = marked.parse(text);
+
+                content.innerHTML = DOMPurify.sanitize(parsedMarkdown);
+
+                // Add sources
+
+                if (sources && sources.length > 0) {
+
+                    const sourcesDiv = document.createElement("div");
+                    sourcesDiv.className = "sources";
+
+                    const title = document.createElement("div");
+                    title.className = "sources-title";
+                    title.textContent = "📚 Sources";
+
+                    sourcesDiv.appendChild(title);
+
+                    sources.forEach((source, index) => {
+
+                        const sourceItem = document.createElement("div");
+                        sourceItem.className = "source-item";
+
+                        sourceItem.textContent =
+                            `${index + 1}. ${source}`;
+
+                        sourcesDiv.appendChild(sourceItem);
+
+                    });
+
+                    content.appendChild(sourcesDiv);
+                }
+
+            } else {
+
+                // User message is plain text
+
+                content.textContent = text;
+
+            }
+
+            messageDiv.appendChild(avatar);
+            messageDiv.appendChild(content);
+
+            messagesContainer.appendChild(messageDiv);
+
+            scrollToBottom();
+        }
+
+        // TYPING INDICATOR
+
+        function showTyping() {
+
+            const messageDiv = document.createElement("div");
+            messageDiv.className = "message bot";
+
+            messageDiv.innerHTML = `
+                <div class="avatar bot-avatar">AI</div>
+
+                <div class="message-content bot-content">
+                    <div class="typing">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            `;
+
+            messagesContainer.appendChild(messageDiv);
+
+            scrollToBottom();
+
+            return messageDiv;
+        }
+
+        // SCROLL TO BOTTOM
+
+        function scrollToBottom() {
+
+            messagesContainer.scrollTop =
+                messagesContainer.scrollHeight;
+
+        }
+
+        // SUGGESTED QUESTION
+
+        function askQuestion(question) {
+
+            messageInput.value = question;
+
+            sendMessage();
+
+        }
+
+        // NEW CONVERSATION
+
+        function newConversation() {
+
+            conversationHistory = [];
+
+            messagesContainer.innerHTML = `
+                <div class="welcome" id="welcomeMessage">
+
+                    <div class="welcome-icon">🤖</div>
+
+                    <h1>How can I help you today?</h1>
+
+                    <p>
+                        I'm your AutoInspect AI assistant.
+                        Ask me anything about car damage,
+                        vehicle maintenance, repair procedures,
+                        insurance or road safety.
+                    </p>
+
+                </div>
+            `;
+
+            messageInput.value = "";
+            messageInput.style.height = "auto";
+
+            messageInput.focus();
+
+        }
+
+        // ENTER TO SEND
+
+        messageInput.addEventListener("keydown", function(event) {
+
+            if (event.key === "Enter" && !event.shiftKey) {
+
+                event.preventDefault();
+
+                sendMessage();
+
+            }
+
+        });
+
+        // AUTO RESIZE TEXTAREA
+
+        messageInput.addEventListener("input", function() {
+
+            this.style.height = "auto";
+
+            this.style.height =
+                Math.min(this.scrollHeight, 120) + "px";
+
+        });
+
+    </script>
+
+</body>
+</html>

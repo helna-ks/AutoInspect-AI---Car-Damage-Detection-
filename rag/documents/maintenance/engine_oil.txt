@@ -1,0 +1,122 @@
+# ENGINE OIL - CAR MAINTENANCE GUIDE
+
+## 1. What is Engine Oil?
+
+Engine oil is a lubricant used in vehicle engines to reduce friction between moving components.
+
+It helps protect engine parts, control heat, remove contaminants and support smooth engine operation.
+
+## 2. Why is Engine Oil Important?
+
+Engine oil performs several important functions:
+
+- Reduces friction between moving engine parts.
+- Helps prevent excessive engine wear.
+- Helps control engine temperature.
+- Carries dirt and contaminants towards the oil filter.
+- Protects engine components against corrosion.
+- Supports efficient engine performance.
+
+## 3. Types of Engine Oil
+
+Conventional Oil:
+
+Conventional engine oil is a petroleum-based lubricant used in some vehicles. Its suitability depends on the engine design and manufacturer's recommendations.
+
+Synthetic Oil:
+
+Synthetic engine oil is formulated to provide specific performance characteristics and may offer improved protection under certain operating conditions.
+
+Semi-Synthetic Oil:
+
+Semi-synthetic oil combines conventional and synthetic base oils.
+
+High-Mileage Oil:
+
+High-mileage engine oil is formulated for certain older or higher-mileage engines.
+
+## 4. What is Engine Oil Viscosity?
+
+Viscosity describes how easily engine oil flows at different temperatures.
+
+Engine oils have grades such as:
+
+- 0W-20
+- 5W-30
+- 10W-40
+
+The correct viscosity depends on the vehicle manufacturer's specifications and operating conditions.
+
+Always check the owner's manual before selecting engine oil.
+
+## 5. Signs That Engine Oil May Need Attention
+
+- Engine oil warning light appears.
+- Engine oil level is below the recommended range.
+- Unusual engine noise.
+- Visible oil leakage.
+- Burning oil smell.
+- Engine overheating.
+
+These symptoms may indicate different problems and should not automatically be attributed to old engine oil.
+
+## 6. How to Check Engine Oil
+
+1. Park the vehicle on level ground.
+2. Switch off the engine.
+3. Allow the engine to cool or follow the manufacturer's checking procedure.
+4. Locate the engine oil dipstick, if fitted.
+5. Remove and wipe the dipstick.
+6. Insert it fully and remove it again.
+7. Check whether the oil level is between the minimum and maximum marks.
+8. Add the correct oil if necessary, following the owner's manual.
+
+Some modern vehicles use electronic oil-level monitoring instead of a traditional dipstick.
+
+## 7. When Should Engine Oil Be Changed?
+
+Engine oil replacement intervals vary depending on:
+
+- Vehicle make and model.
+- Engine type.
+- Type of engine oil.
+- Driving conditions.
+- Manufacturer recommendations.
+- Time and distance travelled.
+
+Always follow the service schedule in the vehicle owner's manual.
+
+There is no single oil-change interval suitable for every vehicle.
+
+## 8. What Happens If Engine Oil Is Not Changed?
+
+Neglecting engine oil maintenance may cause:
+
+- Increased engine friction.
+- Sludge formation.
+- Reduced lubrication.
+- Increased engine wear.
+- Poor engine performance.
+- Serious engine damage in extreme cases.
+
+## 9. Engine Oil Maintenance Tips
+
+- Check the engine oil level regularly.
+- Use the recommended oil grade.
+- Replace the oil filter according to the service schedule.
+- Check for oil leakage.
+- Maintain records of oil changes.
+- Avoid overfilling the engine with oil.
+- Follow the manufacturer's maintenance instructions.
+
+## 10. Important Warning
+
+If the red oil-pressure warning light appears while driving, safely stop the vehicle and switch off the engine as soon as it is safe to do so.
+
+Do not continue driving with a low oil-pressure warning. Seek professional assistance.
+
+## 11. Disclaimer
+
+This document provides general car maintenance information. Engine oil specifications, checking procedures and replacement intervals vary between vehicles.
+
+Always follow the vehicle manufacturer's owner's manual or consult a qualified technician.
